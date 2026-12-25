@@ -1,0 +1,481 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="referrer" content="strict-origin-when-cross-origin"><meta name="description" content="启禾启蒙九大模块，锻炼七大能力。查看学习内容、安卓下载、苹果安装指南与家长交流群。"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>启禾启蒙 · 安装指南</title>
+<meta name="theme-color" content="#fffcf4"><meta name="apple-mobile-web-app-title" content="启禾启蒙">
+<link rel="icon" href="./logo.png"><link rel="apple-touch-icon" href="./logo.png">
+<script>
+const ua=navigator.userAgent,isPad=/iPad/i.test(ua)||navigator.platform==='MacIntel'&&navigator.maxTouchPoints>1;
+const appleDevice=isPad||/iPhone|iPod/i.test(ua),wx=/MicroMessenger/i.test(ua);
+const os=new URLSearchParams(location.search).get('os');
+const apple=os==='apple'||(os!=='android'&&appleDevice);
+document.documentElement.className=(apple?'apple':'android')+(wx?' wechat':'');
+if(appleDevice&&navigator.standalone)location.replace('https://8.152.5.137/learn/');
+</script>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#143f44;--mute:#526567;--accent:#0b7056;--line:#e1e9de;--tint:#e4f4e3;--shade:#1a6e4d;--paper:#fffcf4}
+html{scroll-padding-top:106px;-webkit-text-size-adjust:100%;background:var(--paper)}
+body{margin:0;font:16px/1.6 "PingFang SC","Microsoft YaHei",system-ui,sans-serif;color:var(--ink)}
+button,a,summary{font:inherit;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+a{text-decoration:none;color:inherit}
+button{background:transparent;color:inherit;padding:0;border:0}
+h1,h2,h3,p{margin:0}h2{font-size:clamp(21px,2.3vw,32px);letter-spacing:.02em;line-height:1.35}
+[hidden],.android .forApple,.apple .forAndroid,html:not(.wechat) .forWechat{display:none!important}
+svg{width:1.28em;height:1.28em;stroke:currentColor;stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round;fill:none;flex:none;vertical-align:-.25em}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid #1772bb;outline-offset:4px}
+header,.content{width:min(1150px,92%);margin:auto}
+header,header nav,.brand,.talk,.tools,.primary,.secondary,#platform a,.section-title,.scan{display:flex;align-items:center}
+header{padding:max(18px,env(safe-area-inset-top)) 4px 18px;justify-content:space-between}
+.brand{gap:12px;letter-spacing:.06em;color:#17582e;font-size:25px;font-weight:900;text-shadow:.6px 0 currentColor}
+.brand img{border-radius:27%;width:50px;height:50px;box-shadow:0 2px 5px #49300018}
+header nav{gap:32px;font-weight:600}
+.talk{gap:7px;padding:10px 18px;border-radius:50px;background:#e3f5e5;color:#126549}
+.hero{isolation:isolate;position:relative;margin:auto;width:min(1280px,96%);border-radius:36px;overflow:hidden;container-type:inline-size;background:#f2f9ff}
+.scene{position:relative;aspect-ratio:1672/941;overflow:hidden}
+.scene>img{position:absolute;width:100%;height:100%;object-fit:cover;display:block}
+.copy{position:absolute;top:14%;left:6.4%;transform:rotate(-3deg);text-align:center}
+h1{font-size:5.33cqw;font-weight:900;line-height:1.22;letter-spacing:.052em;color:#17486d;filter:drop-shadow(0 .36cqw 0 #15548a38)}
+h1 span{display:block;position:relative;width:fit-content;margin:auto;white-space:nowrap;-webkit-text-stroke:.018em currentColor}
+h1 span::before{content:attr(data-word);position:absolute;inset:0;z-index:-1;color:#fffdf1;-webkit-text-stroke:.18em #fffdf1}
+h1 span+span{margin-top:.08em;color:#ff8019;text-shadow:0 .04em 0 #dc4c0f}
+.copy p{margin-top:1.65cqw;font-size:1.55cqw;font-weight:650;color:#104570;letter-spacing:.06em;text-shadow:0 1px 3px #fff}
+.install{padding:1.2cqw 1.65cqw 1cqw;background:#fffdf7f7;box-shadow:0 12px 28px #4b519224,inset 0 0 0 2px #fff;border-radius:2.4cqw;text-align:center}
+#platform{display:flex;gap:4px;background:#eef1e9;padding:5px;border-radius:17px;margin-bottom:15px}
+#platform a{border-radius:13px;justify-content:center;gap:7px;flex:1;min-height:clamp(42px,4cqw,50px);color:#596960;font-size:clamp(15px,1.4cqw,18px);font-weight:600}
+#platform [aria-current=page]{background:#fff;color:#14674b;box-shadow:0 2px 6px #25462818}
+#platform svg{fill:currentColor;stroke:none}
+.primary,.secondary,.scan{justify-content:center;gap:9px;margin:auto}
+.primary{width:100%;min-height:clamp(53px,5.2cqw,64px);background:linear-gradient(#25a670,#078059);box-shadow:inset 0 2px #ffffff3d,0 4px 0 #096246,0 7px 11px #00774924;border-radius:17px;color:#fff;font-weight:750;font-size:clamp(18px,1.72cqw,22px);letter-spacing:.04em;margin-bottom:14px}
+.primary:active{box-shadow:0 1px 0 #096246;transform:translateY(3px)}
+.actions small,.hint,.secondary{font-size:14px;color:var(--mute)}
+.secondary{font-weight:650;color:var(--accent);min-height:36px;overflow-wrap:anywhere}
+#copyMsg,#msg{font-size:14px;font-weight:600;color:#086346}
+#copyMsg:not(:empty),#msg:not(:empty){padding-bottom:5px}
+#fallback{min-width:0;width:100%;border:1px solid var(--line);border-radius:8px;padding:6px;font-size:16px}
+
+
+.wechat.apple .hint{display:none}
+
+.scan{color:var(--accent);font-size:15px;font-weight:650;gap:6px}
+.content{padding:48px 0 max(56px,env(safe-area-inset-bottom))}
+.section-title{gap:15px;margin-bottom:22px;justify-content:space-between}
+.section-title small{font-size:15px;color:var(--mute)}
+.chapters{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:23px}
+.chapter{border:1px solid #e9e7d8;border-radius:26px;overflow:hidden;text-align:left;background:white;box-shadow:0 5px 0 #f0ebda;transition:transform .2s}
+.shot{display:block;position:relative;aspect-ratio:1.16;overflow:hidden}
+.shot img{width:100%;display:block;position:absolute;top:-37.8%;height:auto}
+.chapter:nth-child(2) .shot img{top:-34%}
+.chapter:nth-child(3) .shot img{top:-35%}
+.legend{position:relative;display:block;padding:15px 20px 19px}
+.legend b{font-size:21px}.legend small{display:block;font-size:15px;color:var(--mute);margin-top:2px}
+.legend i{position:absolute;top:calc(50% - 18px);right:16px;width:36px;height:36px;display:grid;place-items:center;border-radius:50%;background:#ecf7e6;color:var(--accent)}
+.legend i svg{width:22px;height:22px}
+.support{max-width:900px;margin-inline:auto;margin-top:58px;padding-top:42px;border-top:1px dashed #c8d7c5}
+.guide>h2{margin-bottom:22px}
+.card{border:1px solid #e7e9df;background:white;border-radius:24px;padding:28px}
+.card+.card{margin-top:18px}
+.card h2{font-size:20px}
+.card p{color:var(--mute);line-height:1.74;font-size:15px;margin-top:6px}
+.card strong{color:var(--ink);overflow-wrap:anywhere}
+ol{list-style:none;margin:0;padding:0;counter-reset:number}
+li{position:relative;counter-increment:number;padding:0 0 21px 44px}
+li:last-child{padding-bottom:0}
+li:before{content:counter(number);display:grid;place-items:center;background:var(--tint);color:var(--shade);position:absolute;top:-1px;left:0;font-weight:bold;border-radius:50%;height:30px;width:30px}
+li:not(:last-child):after{content:"";position:absolute;top:34px;bottom:6px;left:14px;width:2px;background:var(--line)}
+h3{font-size:18px;line-height:1.55}
+.example{display:flex;align-items:center;gap:8px;font-weight:600;background:#f3f7fc;color:#1b3858;border:1px solid #dee9f8;padding:10px 12px;font-size:15px;line-height:1.35;border-radius:13px;margin-top:9px;justify-content:space-between}
+.example svg,.share{color:#1266d3}.example svg{width:24px;height:24px}
+.example .pill{color:#fff;background:#1163c7;padding:5px 12px;border-radius:16px;font-size:14px;white-space:nowrap}
+.switch{display:block;position:relative;flex:none;border-radius:20px;background:#24ae63;width:37px;height:22px}
+.switch:after{content:"";position:absolute;right:2px;top:2px;width:18px;height:18px;background:white;border-radius:50%;box-shadow:0 1px 4px #0002}
+.finish{display:flex;align-items:center;gap:12px}.finish img{border-radius:24%}
+details{border-top:1px solid var(--line);margin-top:16px;padding-top:13px}
+summary{color:var(--accent);cursor:pointer;font-weight:600;font-size:15px}
+footer{margin-top:16px;font-size:14px;color:var(--mute)}footer a{display:inline-block;line-height:44px;margin:0 6px;text-decoration:underline;text-underline-offset:3px}
+dialog{color:var(--ink);background:var(--paper);border:0;padding:12px;border-radius:24px;width:min(92vw,880px);max-height:94dvh;box-shadow:0 16px 60px #00193233}
+dialog::backdrop{background:#0b2237a8;backdrop-filter:blur(4px)}
+dialog .section-title{padding-left:8px;margin:0 0 10px}dialog h2{font-size:18px}
+dialog img{display:block;max-width:100%;max-height:70dvh;border-radius:16px;margin:auto}
+dialog button{border-radius:50%;background:#e5eee7;display:grid;place-items:center;width:38px;height:38px}
+dialog p{text-align:center;font-size:15px;margin:12px 8px 5px}
+#qr{width:min(92vw,370px)}
+#qr img{width:273px;image-rendering:pixelated}
+@media(hover:hover){header a:hover,.scan:hover,.secondary:hover{color:#018154}.chapter:hover{transform:translateY(-5px)}.primary:hover{filter:brightness(1.05)}}
+@media(min-width:851px) and (max-width:1110px){
+
+.legend{padding-left:14px;padding-right:10px}.legend small{font-size:14px}.legend i{right:12px;width:31px;height:31px}
+}
+@media(max-width:850px){
+.scan{display:none}
+header,.content{width:min(92%,680px)}header{padding:max(12px,env(safe-area-inset-top)) 0 12px}.brand{font-size:20px;gap:8px}.brand img{width:39px;height:39px}
+header nav{gap:16px;font-size:14px}header a{min-height:40px;display:flex;align-items:center}.talk{padding:7px 12px;gap:4px}
+.hero{width:min(100%,720px);background:transparent;border-radius:0;overflow:visible}
+.scene{aspect-ratio:1.59;border-radius:24px}
+.scene>img{object-position:45% 50%}
+.copy,.wechat .copy{top:15%;left:4%}
+h1{font-size:6cqw;line-height:1.24}
+.copy p{font-size:3.04cqw;letter-spacing:0;margin-top:3cqw}
+.copy p span{display:none}
+.entry{position:relative;width:min(92%,500px);margin:-4.6cqw auto 0}.install{padding:15px 16px 13px;border-radius:24px;box-shadow:0 6px 18px #34472310,0 2px 0 #eeeada;background:#fff;z-index:1}
+#platform{margin-bottom:13px}#platform a{min-height:43px;font-size:16px}
+.content{padding-top:34px}.section-title{margin-bottom:16px;gap:10px}.section-title small{font-size:13px}
+.chapters{gap:12px}.legend{padding:10px 12px 12px}.legend b{font-size:17px}.legend small{font-size:14px}.legend i{display:none}
+.chapter{border-radius:18px}.support{margin-top:32px;grid-template-columns:1fr;gap:24px;padding-top:28px}
+.guide>h2{margin-bottom:16px}.card{padding:20px}
+.primary{font-size:18px}
+}
+@media(max-width:660px){
+header nav>a:first-child{display:none}
+.scene{border-radius:0 0 26px 26px}.chapters{gap:9px}
+.legend{padding:9px 3px 10px;text-align:center}.legend small{display:none}.legend b{font-size:15px}
+.shot{aspect-ratio:.99}.shot img{width:117%;left:-8%;top:-38%}
+.chapter:nth-child(2) .shot img{top:-34%}.chapter:nth-child(3) .shot img{top:-36%}
+.chapter{border-radius:16px}.guide h3{font-size:17px}
+}
+@media(max-width:385px){
+header nav{gap:10px;font-size:13px}.brand{font-size:18px;gap:5px}.brand img{width:34px;height:34px}.talk{padding:6px 10px}
+.legend b{font-size:14px}.section-title h2{font-size:20px}.card{padding:16px 14px}li{padding-left:36px}.actions small,.hint{font-size:13px}
+}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+
+.top{position:sticky;z-index:5;top:0;background:var(--paper);box-shadow:0 1px 0 #573a0410}
+header .talk{background:#078448;--dot:#078448;color:white;font-weight:700;box-shadow:0 3px 0 #036c3b;gap:6px}
+header .talk:hover{color:#fff;background:#056b39;--dot:#056b39}
+.chatMark{width:1.5em;height:1.5em}
+#joinGroup{display:flex;align-items:center;justify-content:space-between;position:relative;gap:8px;padding:11px 12px 11px clamp(14px,1.7vw,24px);border-radius:22px;margin-top:14px;text-align:left;background:linear-gradient(112deg,#e1fbe1 0%,#cef6db 70%,#a7efc1);box-shadow:inset 0 0 0 1px #7adca0,0 3px 0 #0e95532b}
+#joinGroup:target{outline:3px solid #1da858;outline-offset:4px}
+#groupTitle{display:flex;align-items:center;font-size:clamp(17px,1.6vw,22px);font-weight:850;color:#084d2f;line-height:1.35;gap:6px;white-space:nowrap}
+#groupTitle .chatMark{color:#06a95e;flex:none}
+#groupHint{font-size:14px;color:#215c42;line-height:1.45;margin:6px 0 12px}
+.groupText button{display:inline-flex;align-items:center;justify-content:center;gap:5px;font-size:15px;color:#fff;background:#067a45;border-radius:40px;padding:7px 16px;font-weight:650}
+.groupText button:hover{background:#055d37}
+#groupCode,#largeGroup{display:block;object-fit:contain;background:white;border-radius:14px;padding:6px;-webkit-touch-callout:default}
+#groupCode{width:clamp(130px,12.2vw,158px);aspect-ratio:1;flex:none;cursor:zoom-in;box-shadow:0 3px 9px #23633f1c}
+#joinGroup.loading{min-height:148px}
+#joinGroup:not(.ready) #groupHint{margin-bottom:5px}
+#wxGroup{width:min(94vw,426px);padding:16px}
+#wxGroup h2{color:#0b603d;font-size:19px}
+#largeGroup{width:100%;max-width:360px;max-height:62dvh;object-fit:contain;margin:0 auto;padding:10px}
+#wxNote{font-size:16px;color:#125f40;font-weight:600}
+dialog:not([open]){display:none}
+@media(min-width:851px){
+.hero{display:grid;grid-template-columns:100%;background:#f3f6ff}
+.scene,.entry{grid-area:1/1;width:100%;align-self:start}
+.scene:after{content:'';position:absolute;inset:auto 0 0;height:8%;background:linear-gradient(transparent,#f3f6ff)}
+.entry{position:relative;left:5.6%;width:36.5%;margin-block:22vw 2vw;margin-block:22.5cqw 2cqw}
+.copy{top:6.5%;left:6.9%}
+h1{font-size:5.1cqw}
+.copy p{margin-top:1.15cqw}
+.install{border-radius:22px}
+#platform{margin-bottom:11px}
+.primary{min-height:clamp(48px,4.5cqw,57px);margin-bottom:10px}
+#platform a{min-height:clamp(39px,3.6cqw,45px)}
+.secondary{min-height:30px}
+
+}
+@media(min-width:851px) and (max-width:1110px){
+.entry{width:40%;left:4%;margin-top:23.5cqw}
+.copy{left:7.2%}
+#joinGroup{padding:10px 10px 10px 13px}
+#groupCode{width:clamp(120px,14.3vw,148px)}
+#groupTitle{font-size:clamp(16px,1.75vw,19px)}
+#groupHint{font-size:13px}
+}
+@media(max-width:850px){
+html{scroll-padding-top:84px}
+#groupTitle{font-size:clamp(17px,4.9vw,22px);gap:4px}
+#groupCode{width:clamp(122px,36.5vw,166px)}
+#joinGroup{padding:10px 10px 10px clamp(13px,4vw,22px)}
+#groupHint{font-size:clamp(13px,3.4vw,15px)}
+}
+@media(max-width:385px){
+#joinGroup{gap:4px;padding-left:11px;padding-right:8px}
+#groupTitle{font-size:4.65vw}
+#groupCode{width:36vw}
+#groupHint{font-size:12.5px}
+.groupText button{font-size:14px;padding:7px 13px}
+}
+@media(max-width:850px) and (max-height:740px){
+
+.wechat .entry{margin-top:-7cqw}
+.wechat .primary{min-height:48px}
+.wechat #joinGroup{margin-top:10px}
+.wechat #platform a{min-height:39px}
+.wechat #platform{margin-bottom:9px}
+.wechat .install{padding-block:10px}
+.wechat .secondary{min-height:26px}
+}
+@supports not (width:1cqw){
+h1{font-size:5vw}.copy p{font-size:1.5vw;margin-top:2vw}
+.install{padding:15px 20px;border-radius:22px}
+@media(max-width:850px){h1{font-size:6vw}.copy p{font-size:3vw}.entry{margin:-3vw auto 0}}
+}
+
+/* A parent can see the nine activities and the skills they practise together. */
+.learning{display:grid;grid-template-columns:1.02fr 1fr;gap:clamp(26px,5vw,72px);align-items:start}
+.learning h2{font-size:clamp(21px,2.08vw,29px);margin-bottom:18px}
+.subjects{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.subject{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:9px 2px;gap:3px;background:#fff8e8;border:1px solid #eee5cd;border-radius:18px;color:#214f32;font-size:16px;font-weight:700}
+.subject i{display:block;background:var(--icons) no-repeat;mix-blend-mode:multiply;width:clamp(72px,6.1vw,88px);border-radius:22%}
+.stage{font-size:15px;color:var(--mute);margin:16px 0 0}
+.skills{padding:6px 20px;margin:0;background:#fff;border:1px solid #e0e8d9;border-radius:20px}
+.skills>div{display:grid;grid-template-columns:5em 1fr;align-items:baseline;gap:12px;padding:12px 0}
+.skills>div+div{border-top:1px dashed #dce8de}
+.skills dt{color:#097451;font-weight:700}
+.skills dd{margin:0;color:#3e5256;font-size:15px}
+.gallery{margin-top:38px}.gallery h2{font-size:clamp(21px,2.08vw,29px)}
+@media(max-width:850px){
+.learning{grid-template-columns:1fr;gap:30px}
+.learning h2{margin-bottom:14px}
+.subjects{gap:8px}.subject{border-radius:15px;padding:9px 0;font-size:15px}
+.subject i{width:min(17vw,92px)}
+.skills{padding:5px 14px}.skills>div{font-size:15px;grid-template-columns:4.2em 1fr;gap:9px;padding:10px 0}
+.skills dd,.stage{font-size:14px}
+.gallery{margin-top:30px}
+}
+@media(max-width:360px){.skills{padding-inline:10px}.skills>div{font-size:14px;gap:6px}.subject{font-size:14px}}
+/* The browser menu belongs to WeChat and sits outside this document. */
+.showHint,.showHint body{overflow:hidden;overscroll-behavior:none}
+html:not(.wechat) #browserHint{display:none!important}
+#browserHint::backdrop{background:transparent;backdrop-filter:none}
+#browserHint[open]{position:fixed;inset:0;margin:0;width:100%;height:100%;height:100dvh;max-width:none;max-height:none;border:0;outline:0;border-radius:0;color:white;background:rgba(5,25,37,.72);padding:0;overflow:auto;z-index:1000;box-shadow:none}
+#browserHint .menuArrow{display:block;width:clamp(88px,31vw,140px);height:auto;margin:calc(4px + env(safe-area-inset-top)) max(10px,env(safe-area-inset-right)) 0 auto;stroke:#ffe081;stroke-width:6;pointer-events:none}
+.guideBubble{width:min(89vw,396px);text-align:left;position:relative;margin:8px auto max(22px,env(safe-area-inset-bottom));padding:24px;color:#163e39;background:#fffdf4;border-radius:26px;box-shadow:0 10px 36px #04142038}
+#browserHint h2{font-size:clamp(21px,6vw,26px);font-weight:800;margin-bottom:18px}
+#hintSteps p{display:flex;align-items:center;justify-content:flex-start;gap:6px;margin:12px 0;text-align:left;font-size:17px}
+#hintSteps b{display:grid;place-items:center;color:#086448;width:27px;height:27px;border-radius:50%;background:#ddf4de;margin-right:4px;font-size:15px}
+#hintSteps strong{color:#06704d}
+#hintSteps .moreMenu{display:inline-flex;align-items:center;justify-content:center;line-height:1;background:#edf0eb;letter-spacing:3px;font-family:Arial;height:27px;padding:0 8px 0 11px;border-radius:9px;color:#18373a}
+#hintSteps small{display:block;font-size:14px;line-height:1.55;margin-top:16px;color:#52675e}
+.hintActions{margin-top:19px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+#browserHint button{display:flex;width:100%;height:46px;border-radius:14px;color:#0c6646;background:#e2f5df;justify-content:center;align-items:center;gap:5px;font-size:16px;font-weight:650}
+#browserHint #hintDone{background:#087950;color:white}
+#browserHint button:focus:not(:focus-visible){outline:none}
+@media(max-width:355px){.guideBubble{padding:18px 16px}#hintSteps p{font-size:16px}#browserHint button{font-size:15px}}
+@media(max-height:480px){#browserHint .menuArrow{position:absolute;right:0;top:0;width:15vw}.guideBubble{margin:12px auto 8px;padding:15px 22px;width:min(66vw,405px)}#hintSteps p{margin-block:6px}#browserHint h2{margin-bottom:7px}#hintSteps small,.hintActions{margin-top:10px}}
+
+#hintTitle:focus{outline:none}
+
+
+</style></head>
+<body>
+<div class="top"><header><div class="brand"><img src="./logo.png" alt="">启禾启蒙</div>
+<nav aria-label="页面导航"><a href="#discover">学习内容</a><a href="#guide">安装指南</a>
+<button type="button" class="scan" id="showQR" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14v3h3v3m3 0h-1m1-6v1m-6 5h.1"/></svg>扫码下载</button>
+<a class="talk" href="#joinGroup" aria-haspopup="dialog"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" class="chatMark"><path fill="currentColor" stroke="none" d="M22.6 13c-.58-4.87-5.1-8.35-10.62-8.35C5.95 4.65 1 8.63 1 13.63c0 2.63 1.42 5.09 3.96 6.87l-.95 3.4 4.03-1.96a13 13 0 0 0 3.82.59c-.34-.81-.54-1.7-.54-2.61 0-4.79 4.79-8.5 10.46-8.5z"/><path fill="currentColor" stroke="none" d="M31 20.1c0-4.08-4.09-7.43-9.12-7.43-5.06 0-9.2 3.35-9.2 7.43 0 4.1 4.14 7.42 9.2 7.42a12 12 0 0 0 3.44-.48l3.41 1.7-.83-2.91c1.97-1.35 3.1-3.43 3.1-5.73Z"/><g fill="var(--dot,#fff)" stroke="none"><circle cx="8.6" cy="11.1" r="1.35"/><circle cx="15.4" cy="11.1" r="1.35"/><circle cx="19.2" cy="18.1" r="1.18"/><circle cx="24.7" cy="18.1" r="1.18"/></g></svg>加入微信群</a></nav>
+</header></div>
+<main>
+<section class="hero" aria-label="下载和安装">
+ <div class="scene"><img width="1672" height="941" src="./art-1.webp" alt="小禾苗和小猫坐上书页折成的纸飞机，飞向云端" fetchpriority="high"><div class="copy"><h1><span data-word="九大模块">九大模块</span><span data-word="锻炼七大能力">锻炼七大能力</span></h1><p>认汉字、学英语、玩数学<span>、读绘本</span></p></div></div>
+ <div class="entry"><div class="install">
+ <nav id="platform" aria-label="选择安装方式">
+ <a href="?os=android" id="androidLink"><svg aria-hidden="true" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M3 14.5c.3-3 2-5.9 4.6-7.1L6 4.7a.7.7 0 0 1 1.2-.7l1.7 2.9a10.4 10.4 0 0 1 6.2 0L16.8 4a.7.7 0 0 1 1.2.7l-1.6 2.7c2.6 1.2 4.3 4.1 4.6 7.1v1H3Zm5.1-4.1a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 1 0 0-2.2Zm7.8 0a1.1 1.1 0 1 0 0 2.2 1.1 1.1 0 1 0 0-2.2ZM3 17h18v.6c0 1.5-1 2.4-2.5 2.4h-13C4 20 3 19 3 17.6Z"/></svg>安卓</a>
+ <a href="?os=apple" id="appleLink"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M17.2 12.6c0-3 2.5-4.4 2.6-4.5-1.5-2.1-3.7-2.4-4.5-2.4-1.9-.2-3.6 1-4.4 1-.9 0-2.2-1-3.7-.9-1.9 0-3.7 1.1-4.6 2.9-2 3.4-.5 8.3 1.3 11 1 1.3 2 2.9 3.5 2.9 1.4-.1 1.9-1 3.7-1 1.7 0 2.2 1 3.8.9 1.6 0 2.5-1.4 3.4-2.7 1-1.5 1.5-3 1.5-3.1-.1 0-2.6-1.1-2.6-4.1ZM14.5 4C15.3 3 16 1.6 15.8.3c-1.2 0-2.7.8-3.6 1.8-.7.9-1.4 2.2-1.3 3.6 1.4.1 2.8-.7 3.6-1.7Z"/></svg>苹果</a>
+ </nav>
+ <div class="actions"><div class="forAndroid">
+<a class="primary" id="get" href="https://8.152.5.137/qihe-2.0.0.apk" download><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 16v3q0 2 2 2h12q2 0 2-2v-3"/></svg>下载安卓版</a>
+<p role="status" id="msg"></p>
+<small>版本 2.0　·　17.6 MB　·　安卓 8.0 及以上</small>
+</div><div class="forApple">
+
+<a id="openStudy" class="primary" href="https://8.152.5.137/learn/"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="m7 17 3-7 7-3-3 7zM10 10l4 4"/></svg>打开学习页</a>
+<p class="hint">用 Safari 打开学习页，再添加到主屏幕。</p>
+<button class="secondary" id="copyStudy" type="button"><svg aria-hidden="true" viewBox="0 0 24 24"><rect x="9" y="8" width="12" height="14" rx="2"/><path d="M15 5V4q0-2-2-2H5Q3 2 3 4v10q0 2 2 2h2"/></svg>复制学习链接</button>
+<p id="copyMsg" role="status"></p><input id="fallback" aria-label="学习链接，长按复制" readonly hidden>
+</div></div>
+ </div>
+ <section id="joinGroup" class="loading" aria-labelledby="groupTitle">
+ <div class="groupText">
+ <h2 id="groupTitle"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" class="chatMark"><path fill="currentColor" stroke="none" d="M22.6 13c-.58-4.87-5.1-8.35-10.62-8.35C5.95 4.65 1 8.63 1 13.63c0 2.63 1.42 5.09 3.96 6.87l-.95 3.4 4.03-1.96a13 13 0 0 0 3.82.59c-.34-.81-.54-1.7-.54-2.61 0-4.79 4.79-8.5 10.46-8.5z"/><path fill="currentColor" stroke="none" d="M31 20.1c0-4.08-4.09-7.43-9.12-7.43-5.06 0-9.2 3.35-9.2 7.43 0 4.1 4.14 7.42 9.2 7.42a12 12 0 0 0 3.44-.48l3.41 1.7-.83-2.91c1.97-1.35 3.1-3.43 3.1-5.73Z"/><g fill="var(--dot,#fff)" stroke="none"><circle cx="8.6" cy="11.1" r="1.35"/><circle cx="15.4" cy="11.1" r="1.35"/><circle cx="19.2" cy="18.1" r="1.18"/><circle cx="24.7" cy="18.1" r="1.18"/></g></svg>加入微信交流群</h2>
+ <p id="groupHint" aria-live="polite">正在加载群码…</p>
+ <button type="button" id="openGroup" aria-haspopup="dialog" hidden><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M10 4a6 6 0 1 0 0 12 6 6 0 1 0 0-12M15 15l5 5M7 10h6M10 7v6"/></svg>放大群码</button>
+ <button type="button" id="retryGroup" hidden>重新加载</button>
+ </div>
+ <img id="groupCode" alt="启禾启蒙家长微信交流群二维码，点击放大" role="button" tabindex="0" aria-haspopup="dialog" hidden>
+</section></div>
+</section>
+<div class="content">
+<section id="discover" class="learning">
+ <div><h2>九大模块，孩子学什么？</h2>
+ <div class="subjects" style="--icons:url(./art-2.webp)"><div class="subject"><i aria-hidden="true" style="aspect-ratio:221/156;background-size:756.1085972850678% 603.2051282051282%;background-position:7.0344827586206895% 22.802547770700638%"></i><span>汉字启蒙</span></div><div class="subject"><i aria-hidden="true" style="aspect-ratio:217/156;background-size:770.0460829493088% 603.2051282051282%;background-position:41.81568088033012% 22.802547770700638%"></i><span>拼音学习</span></div><div class="subject"><i aria-hidden="true" style="aspect-ratio:218/156;background-size:766.5137614678899% 603.2051282051282%;background-position:76.73778389538884% 22.802547770700638%"></i><span>英语启蒙</span></div><div class="subject"><i aria-hidden="true" style="aspect-ratio:222/153;background-size:752.7027027027027% 615.0326797385621%;background-position:7.108350586611456% 45.558375634517766%"></i><span>趣味数学</span></div><div class="subject"><i aria-hidden="true" style="aspect-ratio:220/158;background-size:759.5454545454545% 595.5696202531645%;background-position:41.90213645761544% 45.466155810983395%"></i><span>思维训练</span></div><div class="subject"><i aria-hidden="true" style="aspect-ratio:217/154;background-size:770.0460829493088% 611.038961038961%;background-position:76.6850068775791% 45.362134688691235%"></i><span>空间想象</span></div><div class="subject"><i aria-hidden="true" style="aspect-ratio:221/151;background-size:756.1085972850678% 623.1788079470199%;background-position:7.0344827586206895% 67.59493670886076%"></i><span>绘本阅读</span></div><div class="subject"><i aria-hidden="true" style="aspect-ratio:228/158;background-size:732.8947368421053% 595.5696202531645%;background-position:41.78794178794179% 67.94380587484035%"></i><span>国学启蒙</span></div><div class="subject"><i aria-hidden="true" style="aspect-ratio:228/154;background-size:732.8947368421053% 611.038961038961%;background-position:76.99237699237699% 67.97966963151207%"></i><span>科学探索</span></div></div>
+ <p class="stage">从小班到幼小衔接，每个模块都能单独选择学习阶段。</p></div>
+ <div><h2>七大能力，孩子怎么练？</h2><dl class="skills"><div><dt>专注力</dt><dd>听完读音，找出对应的汉字。</dd></div><div><dt>观察力</dt><dd>对比两幅图，找出不同之处。</dd></div><div><dt>数感</dt><dd>数一数，哪边更多？多几个？</dd></div><div><dt>逻辑推理</dt><dd>找出排列规律，选出下一个图形。</dd></div><div><dt>空间想象</dt><dd>想一想，图形转动后会朝哪边？</dd></div><div><dt>记忆力</dt><dd>记住卡片的位置，翻出相同的两张。</dd></div><div><dt>表达能力</dt><dd>读完绘本，用自己的话讲一遍。</dd></div></dl></div>
+ </section>
+<section class="gallery"><div class="section-title"><h2>跟小禾苗一起练</h2><small>点图片看实际画面</small></div>
+<div class="chapters"><button type="button" class="chapter" aria-haspopup="dialog" data-screen="./screen1.jpg?v=modules1" data-description="点「听音找字」，听完读音，再选出对应的汉字。"><span class="shot"><img loading="lazy" src="./art-3.webp" alt=""></span><span class="legend"><b>汉字启蒙</b><small>听读音，找汉字</small><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></i></span></button>
+<button type="button" class="chapter" aria-haspopup="dialog" data-screen="./screen2.jpg?v=modules1" data-description="看看图，听听发音，选出和小猫相对应的英文单词。"><span class="shot"><img loading="lazy" src="./art-4.webp" alt=""></span><span class="legend"><b>英语启蒙</b><small>看图听音，选对单词</small><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></i></span></button>
+<button type="button" class="chapter" aria-haspopup="dialog" data-screen="./screen3.jpg?v=modules1" data-description="把获得的宝石放进宝库，还能用它们合成新宝石。"><span class="shot"><img loading="lazy" src="./art-5.webp" alt=""></span><span class="legend"><b>闯关收宝石</b><small>去宝库看看新收获</small><i><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></i></span></button></div></section>
+<div class="support"><section class="guide" id="guide"><h2 class="forAndroid">安卓安装指南</h2><h2 class="forApple">把启禾启蒙添加到主屏幕</h2>
+<div class="forAndroid"><div class="card"><ol>
+<li><h3>打开安装包</h3><p>下载完成后，到浏览器的「下载」里点 <strong>qihe-2.0.0.apk</strong>，按系统提示安装。</p></li>
+<li><h3>从桌面进入学习</h3><p>首次打开请连接 Wi-Fi，确认后就可以免费体验。建议横屏使用。</p></li>
+<li><h3>家长开通更多课程</h3><p>点左上角头像，在「我的资料」复制设备码，联系管理员开通，再点「刷新授权」。</p></li>
+</ol><details><summary>已经安装过了？</summary><p>安卓 2.0 用户重新打开应用即可更新课程。升级安装包时请直接覆盖安装，保留原来的学习进度和宝石。</p></details></div>
+</div>
+<div class="forApple"><div class="card"><ol>
+<li><h3>在 Safari 打开学习页</h3><p>点上方按钮打开学习页，或把链接粘贴到 Safari 地址栏。确认地址以 <strong>/learn/</strong> 结尾，别把安装说明页加到桌面。</p></li>
+<li><h3>找到「共享」按钮</h3><p><strong>iPhone</strong>　看地址栏附近，点方框向上箭头 <svg class="share" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 9H5q-1 0-1 1v10q0 2 2 2h12q2 0 2-2V10q0-1-1-1h-3M12 15V2M8 6l4-4 4 4"/></svg>。如果没看到，先点「···」或页面菜单，再选「共享」。</p>
+<p><strong>iPad</strong>　点 Safari 顶部工具栏里的「分享」按钮。</p>
+<div aria-hidden="true" class="example"><span>共享</span><svg class="share" aria-hidden="true" viewBox="0 0 24 24"><path d="M8 9H5q-1 0-1 1v10q0 2 2 2h12q2 0 2-2V10q0-1-1-1h-3M12 15V2M8 6l4-4 4 4"/></svg></div></li>
+<li><h3>选择「添加到主屏幕」</h3><p>向上滑动分享菜单，查看下方选项。iPad 上如果看到「查看更多」，先点开它。</p>
+<div class="example" aria-hidden="true"><span>添加到主屏幕</span><svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M7 12h10M12 7v10"/></svg></div>
+<details><summary>没有这个选项？</summary><p>确认当前使用的是 Safari。滑到菜单最底部，点「编辑操作」，找到「添加到主屏幕」，点旁边的加号并完成，再次打开分享菜单。</p></details></li>
+<li><h3>确认名称，点「添加」</h3><p>保留名称「启禾启蒙」。如果有「作为网页 App 打开」开关，请打开它，再点「添加」。</p>
+<div class="example" aria-hidden="true"><span>作为网页 App 打开</span><span class="switch"></span></div>
+<div class="example" aria-hidden="true"><span>启禾启蒙</span><span class="pill">添加</span></div></li>
+<li><div class="finish"><div><h3>回到主屏幕开始学习</h3><p>找到小禾苗图标，点开后横过屏幕。首次使用建议连接 Wi-Fi。</p></div><img src="./logo.png" width="54" height="54" alt="桌面上的启禾启蒙图标"></div></li>
+</ol></div>
+<div class="card"><h2>保留进度和会员权限</h2><p>免费体验无需设备码。建议先添加到主屏幕，以后都从同一个图标进入。浏览器和桌面图标的学习记录可能分开保存。</p>
+<details><summary>怎样开通或恢复会员？</summary><p>点左上角头像，进入「家长开通与恢复」。第一次开通请向管理员领取授权码，输入成功后保存恢复码。换设备时用恢复码转移会员，学习记录和宝石保留在原设备。</p></details></div>
+
+<footer>苹果官方说明　<a href="https://support.apple.com/zh-cn/guide/iphone/iphea86e5236/ios" target="_blank" rel="noopener noreferrer">iPhone</a><a href="https://support.apple.com/zh-cn/guide/ipad/ipad8f1f7a29/ipados" target="_blank" rel="noopener noreferrer">iPad</a></footer>
+</div>
+</section></div>
+</div>
+</main>
+<dialog id="browserHint" aria-labelledby="hintTitle" aria-describedby="hintSteps">
+ <svg class="menuArrow" aria-hidden="true" viewBox="0 0 132 92"><path d="M8 78C71 85 120 58 110 9M88 32L110 8L127 35"/></svg>
+ <div class="guideBubble">
+  <h2 id="hintTitle" tabindex="-1" autofocus>请在浏览器中打开</h2>
+  <div id="hintSteps">
+   <p><b>1</b>点微信右上角的 <strong class="moreMenu" aria-label="更多菜单">•••</strong></p>
+   <p><b>2</b>选择<strong>「在浏览器打开」</strong></p>
+   <small class="forApple">也可以关闭提示，复制学习链接到 Safari。</small>
+   <small class="forAndroid">在浏览器中打开后，点「下载安卓版」。</small>
+  </div>
+  <div class="hintActions"><button type="button" id="hintGroup"><svg aria-hidden="true" viewBox="0 0 32 32" fill="none" class="chatMark"><path fill="currentColor" stroke="none" d="M22.6 13c-.58-4.87-5.1-8.35-10.62-8.35C5.95 4.65 1 8.63 1 13.63c0 2.63 1.42 5.09 3.96 6.87l-.95 3.4 4.03-1.96a13 13 0 0 0 3.82.59c-.34-.81-.54-1.7-.54-2.61 0-4.79 4.79-8.5 10.46-8.5z"/><path fill="currentColor" stroke="none" d="M31 20.1c0-4.08-4.09-7.43-9.12-7.43-5.06 0-9.2 3.35-9.2 7.43 0 4.1 4.14 7.42 9.2 7.42a12 12 0 0 0 3.44-.48l3.41 1.7-.83-2.91c1.97-1.35 3.1-3.43 3.1-5.73Z"/><g fill="var(--dot,#fff)" stroke="none"><circle cx="8.6" cy="11.1" r="1.35"/><circle cx="15.4" cy="11.1" r="1.35"/><circle cx="19.2" cy="18.1" r="1.18"/><circle cx="24.7" cy="18.1" r="1.18"/></g></svg>查看群码</button><button type="button" id="hintDone">知道了</button></div>
+ </div>
+</dialog>
+<dialog id="wxGroup" aria-labelledby="wxTitle"><div class="section-title"><h2 id="wxTitle">启禾启蒙微信交流群</h2><button type="button" aria-label="关闭" data-close><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6 18 18M6 18 18 6"/></svg></button></div>
+ <img id="largeGroup" alt="启禾启蒙微信交流群二维码">
+ <p id="wxNote"></p></dialog>
+<dialog id="snap" aria-labelledby="snapTitle"><div class="section-title"><h2 id="snapTitle"></h2><button type="button" aria-label="关闭" data-close><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6 18 18M6 18 18 6"/></svg></button></div><img id="snapPhoto" alt=""><p id="snapNote"></p></dialog>
+<dialog id="qr" aria-labelledby="qrTitle"><div class="section-title"><h2 id="qrTitle">手机扫码安装</h2><button type="button" aria-label="关闭" data-close><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 6 18 18M6 18 18 6"/></svg></button></div><img src="./download-qr.png" alt="启禾启蒙下载页二维码"><p>用手机扫码打开此页，选择安卓或苹果。</p></dialog>
+<script>
+
+const $=id=>document.getElementById(id);
+$(apple?'appleLink':'androidLink').setAttribute('aria-current','page');
+document.title='启禾启蒙 · '+(apple?'苹果安装指南':'安卓下载');
+
+const study=$('openStudy').href;
+$('copyStudy').onclick=async()=>{
+ const msg=$('copyMsg'), fallback=$('fallback');
+ try{
+   await navigator.clipboard.writeText(study);
+   fallback.hidden=true;msg.textContent='已复制。打开 Safari，在地址栏长按并粘贴。'
+ }catch{
+   fallback.value=study;fallback.hidden=false;fallback.focus();fallback.select();fallback.setSelectionRange(0,study.length);
+   msg.textContent='请长按下方链接复制，再到 Safari 地址栏粘贴。'
+ }
+};
+if(wx&&apple){
+ const jump=$('openStudy'),copy=$('copyStudy');
+ jump.before(copy);copy.className='primary';jump.className='secondary';
+ jump.textContent=study;
+ document.querySelector('.hint').textContent='复制后打开 Safari，长按地址栏并粘贴。';
+ jump.onclick=e=>{e.preventDefault();copy.click()};
+}
+const downloadButton=$('get');
+downloadButton.addEventListener('click',e=>{
+ if(wx){e.preventDefault();openBrowserHint();return}
+ $('msg').textContent='已请求下载，请查看浏览器下载列表。';
+});
+
+function showBox(id){
+ const box=$(id);
+ if(typeof box.showModal==='function')box.showModal();
+ else box.setAttribute('open','');
+}
+document.querySelectorAll('dialog').forEach(box=>{
+ box.addEventListener('click',e=>{
+  if(box.id!=='browserHint'&&(e.target===box||e.target.closest('[data-close]'))){
+   if(typeof box.close==='function')box.close();
+   else box.removeAttribute('open');
+  }
+ });
+});
+document.querySelectorAll('[data-screen]').forEach((btn,i)=>{
+ btn.addEventListener('click',()=>{
+  $('snapTitle').textContent=btn.querySelector('b').textContent;
+  $('snapPhoto').src=btn.dataset.screen;
+  $('snapPhoto').alt=btn.dataset.description;
+  $('snapNote').textContent=btn.dataset.description;
+  showBox('snap');
+ });
+});
+$('showQR').onclick=()=>showBox('qr');
+
+
+(()=>{
+ const pic=$('groupCode'),hint=$('groupHint'),group=$('joinGroup'),zoom=$('wxGroup'),big=$('largeGroup'),btn=$('openGroup'),retry=$('retryGroup');
+ const link=document.querySelector('.talk');
+ const mobile=appleDevice||/Android|Mobile/i.test(ua);
+ const help=wx?'长按群码，选择「识别图中二维码」加入群聊。':mobile?'长按保存群码，再打开微信「扫一扫」，从相册选这张图片。':'打开手机微信，用「扫一扫」扫描群码。';
+ $('wxNote').textContent=help;
+ function enlarge(e){
+   if(pic.hidden)return;
+   e.preventDefault();
+   big.src=pic.src;
+   showBox('wxGroup');
+ }
+ [link,pic,btn].forEach(el=>el.addEventListener('click',enlarge));
+ pic.onkeydown=e=>{if(e.key==='Enter'||e.key===' ')enlarge(e)};
+ function refresh(){
+   retry.hidden=true;
+   if(pic.hidden){group.className='loading';hint.textContent='正在加载群码…'}
+   pic.src='https://8.152.5.137/api/group.png?v='+Date.now();
+ }
+ pic.onload=()=>{
+  if(zoom.open)big.src=pic.src;
+  group.className='ready';
+  hint.textContent=wx?'长按右侧群码，识别进群':mobile?'长按保存，用微信扫一扫':'微信扫一扫，和家长聊陪学';
+  pic.hidden=btn.hidden=false;
+  retry.hidden=true;
+ };
+ pic.onerror=()=>{
+  pic.hidden=btn.hidden=true;
+  group.className='unavailable';
+  hint.textContent='群码暂时不可用，请稍后再试';
+  retry.hidden=false;
+  if(zoom.open){if(zoom.close)zoom.close();else zoom.removeAttribute('open')}
+  big.removeAttribute('src');
+ };
+ retry.onclick=refresh;
+ refresh();
+ window.addEventListener('pageshow',e=>{if(e.persisted)refresh()});
+ document.addEventListener('visibilitychange',()=>{if(!document.hidden)refresh()});
+})();
+
+
+function openBrowserHint(){
+ if(!wx)return;
+ const box=$('browserHint');
+ if(box.hasAttribute('open'))return;
+ document.documentElement.classList.add('showHint');
+ showBox('browserHint');
+}
+if(wx){
+ const box=$('browserHint');
+ const restore=()=>{document.documentElement.classList.remove('showHint')};
+ function dismiss(){
+  if(typeof box.close==='function' && box.open)box.close();
+  else box.removeAttribute('open');
+  restore();
+ }
+ box.addEventListener('close',restore);
+ box.addEventListener('click',e=>{
+  if(e.target===box || e.target.closest('#hintDone'))dismiss();
+ });
+ $('hintGroup').addEventListener('click',()=>{
+  dismiss();
+  if(!$('openGroup').hidden)$('openGroup').click();
+  else $('joinGroup').scrollIntoView({block:'center'});
+ });
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&box.hasAttribute('open'))dismiss()});
+ // A platform switch is still the same visit.
+ const fromDownload=document.referrer.split(/[?#]/)[0]===location.origin+location.pathname;
+ if(!fromDownload&&!location.hash)openBrowserHint();
+}
+
+</script></body></html>
